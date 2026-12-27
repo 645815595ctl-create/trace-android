@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="trace_canvas">#F4F1EB</color>
+    <color name="trace_canvas_dark">#14120F</color>
+    <color name="trace_accent">#B5603C</color>
+</resources>

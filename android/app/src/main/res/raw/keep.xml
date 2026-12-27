@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  闹钟铃声由 Dart 侧按文件名引用（RawResourceAndroidNotificationSound('trace_alarm')），
+  R8 / shrinkResources 看不到 Java 侧引用就会把它当无用资源删掉，
+  结果就是 release 包里闹钟静音、甚至 schedule 直接抛 invalid_sound。
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/trace_alarm,@drawable/trace_notification" />

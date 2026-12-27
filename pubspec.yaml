@@ -1,0 +1,42 @@
+name: trace
+description: "时迹 · 把日程、想法与课表放在同一个地方。"
+publish_to: 'none'
+
+version: 1.5.0+44
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  intl: ^0.20.3
+  path_provider: ^2.1.6
+  image_picker: ^1.2.4
+  google_mlkit_text_recognition: ^0.13.0
+  flutter_local_notifications: ^23.0.2
+  timezone: ^0.11.2
+  shared_preferences: ^2.5.3
+  flutter_timezone: ^4.1.0
+  image: ^4.13.0
+  lunar: ^1.7.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+
+flutter:
+
+  uses-material-design: true
+  shaders:
+    - shaders/trace_glass.frag
+  assets:
+    - LICENSE
+    - NOTICE
+    - THIRD_PARTY_NOTICES.md
+    - third_party/android/NOTICES.txt
